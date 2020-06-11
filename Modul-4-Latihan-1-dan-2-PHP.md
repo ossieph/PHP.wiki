@@ -1,0 +1,69 @@
+**Latihan 1**
+
+1. Pertama, form digunakan untuk menerima input dari user untuk kemudian diolah sesuai dengan keperluan.  form HTML hanya 
+   digunakan untuk menerima input dari user dan mengirim data tersebut ke alamat tertentu.
+   Elemen form <form..> memiliki beberapa atribut penting yang akan menentukan kemana data dikirm dan dengan cara apa data 
+   dikirim, atribur ini disebut dengan Action dan Method. Membuat file php1.php dan inputfrom.html terlebih dahulu
+   kemundian diletakkan di folder htdocs(xampp/htdocs/test/php1.php)
+   
+   ![1 1benar](https://user-images.githubusercontent.com/62318886/84343091-6e951500-abd1-11ea-9edc-6e3227bbff1f.PNG)
+
+   Selanjutnya membuat file form htmlnya berikut merupakan script yang diberi nama inputfrom.html
+
+
+
+  Pada script diatas terdapat atribut Action yang berisi alamat url kemana data form tersebut akan dikirim. Pada script.
+  diatas action dengan php1.php, yang amana ketika tombil submit diklik akan dikirim ke http://localhost/test/php1.php
+
+
+
+  Terdapat juga atribut Method, atribut method ini digunakan untuk menentukan dengen cara apa data dikirim, atribut ini 
+  memiliki dua nilai yaitu POST dan GET, untuk tugas ini saya menggunakan method POST
+
+
+  
+  Pada gambar diatas menggunakan method POST, data pada form akan dikirim melalui request header, sehingga tidak terlihat 
+  oleh user.
+
+
+   Pada gambar diatas terlihat bahwa tidak ada data yang dikirim melalui URL. Saya menggunakan method POST dikarenakan 
+   lebih aman, data tidak terekspose selain itu data yang dikirim tidak tersimpan pada history browser, dan browser akan 
+   memperlakukan sebagai data sensitif sehingga ketika direfresh browser akan meminta konfirmasi pengiriman ulang data.
+
+   Output dari inputfrom.html
+
+
+
+2. Kedua mengambil data dari form HTML dengan PHP, pada inputform.html menggunakan method POST maka menggunakan variable 
+   $_POST yang berbentuk array dengan index berupa nilai atribut name elemen input.
+   Gambar dibawah ini merupakan script dari php1.php.
+
+
+
+
+
+
+
+
+
+3. Menampilkan hasil output dari Form HTML dan PHP, gambar dibawah ini merupakan jasil dari file inputfrom.html dan 
+   php1.php.
+
+
+
+
+**Latihan 2.**
+
+1. Gambar dibawah ini merupakan script dari mhs.html.
+
+
+
+2. Hasil dari script diatas sebagai berikut.
+
+
+
+3. Untuk script PHP nya, sebagai berikut :
+
+
+
+4. Jadi hasil output dari kedua file tersebut adalah sebagai berikut.
