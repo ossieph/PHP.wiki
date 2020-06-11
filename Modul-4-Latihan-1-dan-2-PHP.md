@@ -14,17 +14,18 @@
 
    Pada script diatas terdapat atribut Action yang berisi alamat url kemana data form tersebut akan dikirim. Pada script.
    diatas action dengan php1.php, yang amana ketika tombil submit diklik akan dikirim ke http://localhost/test/php1.php
+   
+   ![1 benar](https://user-images.githubusercontent.com/62318886/84343396-435ef580-abd2-11ea-939d-0f06936b1650.PNG)
 
-
-
-  Terdapat juga atribut Method, atribut method ini digunakan untuk menentukan dengen cara apa data dikirim, atribut ini 
-  memiliki dua nilai yaitu POST dan GET, untuk tugas ini saya menggunakan method POST
-
-
+   Terdapat juga atribut Method, atribut method ini digunakan untuk menentukan dengen cara apa data dikirim, atribut ini 
+   memiliki dua nilai yaitu POST dan GET, untuk tugas ini saya menggunakan method POST
+   
+   ![8 bener](https://user-images.githubusercontent.com/62318886/84343429-5bcf1000-abd2-11ea-9350-576241f2b14c.PNG)
   
-  Pada gambar diatas menggunakan method POST, data pada form akan dikirim melalui request header, sehingga tidak terlihat 
-  oleh user.
+   Pada gambar diatas menggunakan method POST, data pada form akan dikirim melalui request header, sehingga tidak terlihat 
+   oleh user.
 
+   ![2 2](https://user-images.githubusercontent.com/62318886/84343479-7f925600-abd2-11ea-8335-9a749d8271ec.PNG)   
 
    Pada gambar diatas terlihat bahwa tidak ada data yang dikirim melalui URL. Saya menggunakan method POST dikarenakan 
    lebih aman, data tidak terekspose selain itu data yang dikirim tidak tersimpan pada history browser, dan browser akan 
