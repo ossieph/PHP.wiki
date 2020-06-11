@@ -33,25 +33,18 @@
 
    Output dari inputfrom.html
 
-
+   ![5](https://user-images.githubusercontent.com/62318886/84343743-3d1d4900-abd3-11ea-92a4-f8866af49256.PNG)
 
 2. Kedua mengambil data dari form HTML dengan PHP, pada inputform.html menggunakan method POST maka menggunakan variable 
    $_POST yang berbentuk array dengan index berupa nilai atribut name elemen input.
    Gambar dibawah ini merupakan script dari php1.php.
 
-
-
-
-
-
-
-
+   ![2](https://user-images.githubusercontent.com/62318886/84343787-57efbd80-abd3-11ea-86e0-4612bf072d6d.PNG)
 
 3. Menampilkan hasil output dari Form HTML dan PHP, gambar dibawah ini merupakan jasil dari file inputfrom.html dan 
    php1.php.
-
-
-
+  
+   ![7](https://user-images.githubusercontent.com/62318886/84343828-6dfd7e00-abd3-11ea-8389-3de12330c1dc.PNG)
 
 **Latihan 2.**
 
