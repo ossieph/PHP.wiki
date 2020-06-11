@@ -10,10 +10,10 @@
 
    Selanjutnya membuat file form htmlnya berikut merupakan script yang diberi nama inputfrom.html
 
+   ![1](https://user-images.githubusercontent.com/62318886/84343175-a7cd8500-abd1-11ea-9ca3-a29f54a76961.PNG)
 
-
-  Pada script diatas terdapat atribut Action yang berisi alamat url kemana data form tersebut akan dikirim. Pada script.
-  diatas action dengan php1.php, yang amana ketika tombil submit diklik akan dikirim ke http://localhost/test/php1.php
+   Pada script diatas terdapat atribut Action yang berisi alamat url kemana data form tersebut akan dikirim. Pada script.
+   diatas action dengan php1.php, yang amana ketika tombil submit diklik akan dikirim ke http://localhost/test/php1.php
 
 
 
