@@ -50,14 +50,16 @@
 
 1. Gambar dibawah ini merupakan script dari mhs.html.
 
-
+   ![3](https://user-images.githubusercontent.com/62318886/84344040-ecf2b680-abd3-11ea-8d5c-451e3dfc30f8.PNG)
 
 2. Hasil dari script diatas sebagai berikut.
 
-
+   ![9](https://user-images.githubusercontent.com/62318886/84344068-fd0a9600-abd3-11ea-83fd-b2f182a59cbf.PNG)
 
 3. Untuk script PHP nya, sebagai berikut :
 
-
+   ![4](https://user-images.githubusercontent.com/62318886/84344087-0c89df00-abd4-11ea-9598-1773f6bc9167.PNG)
 
 4. Jadi hasil output dari kedua file tersebut adalah sebagai berikut.
+
+   ![10](https://user-images.githubusercontent.com/62318886/84344099-19a6ce00-abd4-11ea-96d8-f6e30074b492.PNG)
